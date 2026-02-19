@@ -1,0 +1,836 @@
+{
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": 0.10398512044519737
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "3D",
+          "xrCameraType": "world",
+          "headset": "AR",
+          "phone": "AR"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        6.408263823061488,
+        17.601589657548153
+      ],
+      "rotation": [
+        -2.6143853121190206e-17,
+        0.9856295173852934,
+        -0.16892144463872472,
+        -5.5370560716585054e-17
+      ],
+      "scale": [
+        0.9999998646558023,
+        0.9999999931513283,
+        0.999999871504474
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": 1.1039851204451974
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "order": -1.1039851204451974
+    },
+    "c5acdb49-0254-4c14-bb56-8171538c98c3": {
+      "id": "c5acdb49-0254-4c14-bb56-8171538c98c3",
+      "position": [
+        -0.3334498195194162,
+        0.6212764322056815,
+        0.8702728285913065
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1.0022701352339285,
+        3.208232303332264,
+        1.9999999999999996
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/SWolfVideo.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1",
+      "parentId": "49467a7d-7f6e-4686-9f6d-ebb64a3c017e",
+      "order": 7.325562529629088,
+      "audio": {
+        "paused": true,
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "49467a7d-7f6e-4686-9f6d-ebb64a3c017e": {
+      "id": "49467a7d-7f6e-4686-9f6d-ebb64a3c017e",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "Wolf Logo",
+      "imageTarget": {
+        "name": "LimitlessWolf"
+      },
+      "order": 4.526722143005128,
+      "audio": {}
+    },
+    "fd5ac3fa-341e-4789-91d3-8dfb3478c3e2": {
+      "id": "fd5ac3fa-341e-4789-91d3-8dfb3478c3e2",
+      "position": [
+        3.572391156270583,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        2.6499479889636244,
+        2.6499479889636235,
+        2.6499479889636235
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "Print",
+      "imageTarget": {
+        "name": "placedaprintwhitetee"
+      },
+      "order": 5.81904508440354
+    },
+    "1d52a5b6-1ad7-4292-88b7-da44ecbfc12d": {
+      "id": "1d52a5b6-1ad7-4292-88b7-da44ecbfc12d",
+      "position": [
+        0.12091595704901992,
+        0.4688970763148136,
+        0.3883014071355442
+      ],
+      "rotation": [
+        0.7071067811865475,
+        0,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.3940472945481046,
+        1.2613318655003642,
+        0.7863095600591444
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/GRogersVideo.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 550,
+            "height": 150
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1 (1)",
+      "parentId": "fd5ac3fa-341e-4789-91d3-8dfb3478c3e2",
+      "order": 6.968911562684961,
+      "audio": {
+        "paused": true,
+        "src": {
+          "type": "asset",
+          "asset": "assets/GRogersAudio.mp3"
+        },
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "21658d28-301b-4afe-9cf5-ee0564943aa2": {
+      "id": "21658d28-301b-4afe-9cf5-ee0564943aa2",
+      "position": [
+        7.204278526372151,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.704540740759909,
+        0,
+        0,
+        0.7096635432438942
+      ],
+      "scale": [
+        3.3488329491371043,
+        3.348832949137104,
+        3.348832949137104
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "Wolfiniti",
+      "imageTarget": {
+        "name": "Wolfinity"
+      },
+      "order": 10.22298549029793
+    },
+    "b35a9389-2f6f-41a5-a7f2-1fbfd5399769": {
+      "id": "b35a9389-2f6f-41a5-a7f2-1fbfd5399769",
+      "position": [
+        0.04546253868802408,
+        0.3773592976774847,
+        0.8708214994511556
+      ],
+      "rotation": [
+        0.7045407407599089,
+        0,
+        0,
+        0.7096635432438945
+      ],
+      "scale": [
+        0.6449851675449422,
+        2.0645753843647086,
+        1.2870485608042253
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/Wolfinity.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 1500,
+            "height": 750
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1 (2)",
+      "parentId": "21658d28-301b-4afe-9cf5-ee0564943aa2",
+      "order": 11.13170652370861,
+      "audio": {
+        "paused": true,
+        "src": {
+          "type": "asset",
+          "asset": "assets/WolfinityAudio.mp3"
+        },
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "b358b581-5c46-4e19-87e8-f47a105d27c1": {
+      "id": "b358b581-5c46-4e19-87e8-f47a105d27c1",
+      "position": [
+        10.782083523855649,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7061920250604944,
+        0,
+        0,
+        0.708020355456648
+      ],
+      "scale": [
+        2.086814998171485,
+        2.0868149981714876,
+        2.0868149981714876
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "GOTB",
+      "imageTarget": {
+        "name": "getofftheblock"
+      },
+      "order": 11.67241009290871
+    },
+    "58665f36-1e75-4667-8ade-21e3ca867d05": {
+      "id": "58665f36-1e75-4667-8ade-21e3ca867d05",
+      "position": [
+        0.05781153459037913,
+        0.5980877832435558,
+        1.0270122449193886
+      ],
+      "rotation": [
+        0.7061920250604948,
+        0,
+        0,
+        0.7080203554566475
+      ],
+      "scale": [
+        0.7505335508711279,
+        2.3222103713550784,
+        1.497667194674923
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/GOTB.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 1500,
+            "height": 750
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1 (3)",
+      "parentId": "b358b581-5c46-4e19-87e8-f47a105d27c1",
+      "order": 12.714455752097392,
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/GOTB.mp3"
+        },
+        "paused": true,
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "c0691a11-fc32-492f-94a7-f2e319e19cdb": {
+      "id": "c0691a11-fc32-492f-94a7-f2e319e19cdb",
+      "position": [
+        13.988698416022222,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865476,
+        8.659560562354933e-17,
+        8.659560562354933e-17,
+        -0.7071067811865475
+      ],
+      "scale": [
+        2.803413281432756,
+        2.803413281432758,
+        2.803413281432758
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "LWO",
+      "imageTarget": {
+        "name": "IMG_0333"
+      },
+      "order": 13.130646439474951
+    },
+    "c623afac-68b7-41f2-b978-145d4c1fbbe3": {
+      "id": "c623afac-68b7-41f2-b978-145d4c1fbbe3",
+      "position": [
+        0.03163510689747184,
+        0.442191385211892,
+        0.6823699750337209
+      ],
+      "rotation": [
+        0.7071067811865477,
+        8.659560562354933e-17,
+        8.659560562354927e-17,
+        0.7071067811865474
+      ],
+      "scale": [
+        0.7150355902727925,
+        2.2888043832713914,
+        1.4268320787706672
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/LWO.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 1500,
+            "height": 750
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1 (4)",
+      "parentId": "c0691a11-fc32-492f-94a7-f2e319e19cdb",
+      "order": 14.325702076539118,
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/LWO.mp3"
+        },
+        "paused": true,
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "14b51391-84e4-452e-b021-d326b31c1837": {
+      "id": "14b51391-84e4-452e-b021-d326b31c1837",
+      "position": [
+        17.779864194186338,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.6609927513912651,
+        0,
+        0,
+        0.7503922858133638
+      ],
+      "scale": [
+        2.3444314628977945,
+        2.344431462897793,
+        2.344431462897793
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {},
+      "name": "WolfOnes",
+      "imageTarget": {
+        "name": "IMG_0322"
+      },
+      "order": 14.322001650011373
+    },
+    "0b17ec57-8a71-495a-a0fe-23eff520e475": {
+      "id": "0b17ec57-8a71-495a-a0fe-23eff520e475",
+      "position": [
+        0.12749379542749573,
+        0.5398272353412434,
+        0.5816085936866808
+      ],
+      "rotation": [
+        0.6609927513912652,
+        -3.2716513904537046e-32,
+        2.119228915751802e-32,
+        0.7503922858133638
+      ],
+      "scale": [
+        0.6034661621571283,
+        2.137916910214914,
+        1.332769393285107
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1.78,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#000000",
+        "opacity": 1,
+        "textureFiltering": "sharp",
+        "normalScale": 1,
+        "metalness": 0,
+        "roughness": 0,
+        "emissiveColor": "#fafafa",
+        "wireframe": true
+      },
+      "components": {
+        "79f469ef-c539-4741-aa96-58200b0c3a6f": {
+          "id": "79f469ef-c539-4741-aa96-58200b0c3a6f",
+          "name": "chromakey",
+          "parameters": {
+            "video": "assets/WolfOnes.mp4",
+            "similarity": 0.095,
+            "smoothness": 0.082,
+            "spill": 0.214,
+            "bgRed": 25,
+            "bgGreen": 174,
+            "bgBlue": 49,
+            "r": 18,
+            "g": 151,
+            "b": 40,
+            "width": 1500,
+            "height": 750
+          }
+        },
+        "cb9e634d-6572-49e1-a863-8ed6cf93dd3c": {
+          "id": "cb9e634d-6572-49e1-a863-8ed6cf93dd3c",
+          "name": "look-at-animation",
+          "parameters": {
+            "target": {
+              "type": "entity",
+              "id": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+            }
+          }
+        }
+      },
+      "name": "Experience1 (5)",
+      "parentId": "14b51391-84e4-452e-b021-d326b31c1837",
+      "order": 15.823902570404824,
+      "audio": {
+        "paused": true,
+        "src": {
+          "type": "asset",
+          "asset": "assets/WolfOnes.mp3"
+        },
+        "pitch": 1,
+        "positional": true,
+        "refDistance": 0.35,
+        "rolloffFactor": 1.2
+      }
+    },
+    "2fd2b9ea-1b61-4639-81c6-4e3c0900a92b": {
+      "id": "2fd2b9ea-1b61-4639-81c6-4e3c0900a92b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {
+        "e2d1f556-8c71-4437-af5e-5e92f9968943": {
+          "id": "e2d1f556-8c71-4437-af5e-5e92f9968943",
+          "name": "smartbook-ui",
+          "parameters": {}
+        }
+      },
+      "name": "smartbook-ui",
+      "order": 15.51218501985988
+    },
+    "2128ccf1-3263-4315-a38f-e82f60689caa": {
+      "id": "2128ccf1-3263-4315-a38f-e82f60689caa",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "components": {
+        "66247fb0-e088-452c-899a-e2bea2340f2f": {
+          "id": "66247fb0-e088-452c-899a-e2bea2340f2f",
+          "name": "image-audio-router",
+          "parameters": {
+            "wolfLogoAudio": {
+              "type": "entity",
+              "id": "c5acdb49-0254-4c14-bb56-8171538c98c3"
+            },
+            "printAudio": {
+              "type": "entity",
+              "id": "1d52a5b6-1ad7-4292-88b7-da44ecbfc12d"
+            },
+            "wolfinitiAudio": {
+              "type": "entity",
+              "id": "b35a9389-2f6f-41a5-a7f2-1fbfd5399769"
+            },
+            "gotbAudio": {
+              "type": "entity",
+              "id": "58665f36-1e75-4667-8ade-21e3ca867d05"
+            },
+            "lwoAudio": {
+              "type": "entity",
+              "id": "c623afac-68b7-41f2-b978-145d4c1fbbe3"
+            },
+            "wolfOnesAudio": {
+              "type": "entity",
+              "id": "0b17ec57-8a71-495a-a0fe-23eff520e475"
+            }
+          }
+        }
+      },
+      "name": "audio-router",
+      "order": 17.004452556958512
+    }
+  },
+  "spaces": {
+    "c1059ea7-71e9-45f5-8371-da8d23b0ce71": {
+      "id": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+      "name": "Default",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "reflections": {
+        "type": "url",
+        "url": "https://cdn.8thwall.com/web/assets/envmap/basic_env_map-m9hqpneh.jpg"
+      }
+    }
+  },
+  "entrySpaceId": "c1059ea7-71e9-45f5-8371-da8d23b0ce71",
+  "runtimeVersion": {
+    "type": "version",
+    "level": "major",
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  },
+  "historyVersion": "mgsfiz0e"
+}

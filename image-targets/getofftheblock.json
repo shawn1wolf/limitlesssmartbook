@@ -1,0 +1,18 @@
+{
+  "imagePath": "image-targets/getofftheblock_target.jpeg",
+  "name": "getofftheblock",
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 100,
+    "width": 600,
+    "height": 800,
+    "isRotated": false,
+    "originalWidth": 800,
+    "originalHeight": 800
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1758138268271,
+  "updated": 1758138268271
+}

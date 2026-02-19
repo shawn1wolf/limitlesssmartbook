@@ -1,0 +1,18 @@
+{
+  "imagePath": "image-targets/Wolfinity_target.png",
+  "name": "Wolfinity",
+  "type": "PLANAR",
+  "properties": {
+    "top": 368,
+    "left": 0,
+    "width": 949,
+    "height": 1265,
+    "isRotated": true,
+    "originalWidth": 949,
+    "originalHeight": 2000
+  },
+  "userMetadataIsJson": true,
+  "loadAutomatically": true,
+  "created": 1758137733050,
+  "updated": 1758586010143
+}
